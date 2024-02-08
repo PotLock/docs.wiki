@@ -1,4 +1,5 @@
 The following is best practices for Open Source Software Development for Potlock protocol in adhereance to https://publiccode.net/standard-for-public-code/#standard-compliance-and-certification
+
 ![Standard for Public Code Commitment](https://raw.githubusercontent.com/publiccodenet/standard/develop/assets/standard-for-public-code-commitment.svg)
 
 # Principles
